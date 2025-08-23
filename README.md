@@ -2,7 +2,7 @@
 
 A full-stack car rental application built with modern technologies for seamless browsing, booking, and managing rentals, enhanced by optimized image delivery via ImageKit.
 
-**Live Demo:** [car-rental-gs.vercel.app](https://car-rental-gs.vercel.app)
+
 
 ---
 
